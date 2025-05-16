@@ -86,6 +86,9 @@ To run the complete pipeline via `main.py`:
 python main.py
 ```
 
+After the script execution you will find the final condensation table in `data/final_condensation_table`.
+Moreover, if you need to perform the computation manually, the sections below highlight each step.
+
 ---
 
 #### Step 3a: SMILES Extraction
