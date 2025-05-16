@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Git
+.git/
+.gitignore
+.env
+*.env
+
+# data
+data/
+*.h5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.npz
+*.npy
+*.csv
+*.tsv
+*.zip
+*.tar.gz
+
+# doc
+docs/
+*.png
+*.md
+
+# IDE
+.idea/
+
+# build
+*.egg-info/
+dist/
+build/
+
+# MAC
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
